@@ -1,0 +1,359 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --roxo: #8b0000;
+  --roxo2: #ff0000;
+  --verde: #ffffff;
+  --card: rgba(8,8,8,0.96);
+  --borda: rgba(255,0,0,0.18);
+  --borda2: rgba(255,0,0,0.28);
+  --muted: #b8b8b8;
+}
+
+body {
+  min-height: 100vh;
+  font-family: Arial, Helvetica, sans-serif;
+  color: white;
+  background:
+    radial-gradient(circle at top left, rgba(255,0,0,0.35), transparent 28%),
+    radial-gradient(circle at bottom right, rgba(255,0,0,0.25), transparent 30%),
+    linear-gradient(135deg, #000000, #080808 45%, #120000);
+  overflow-x: hidden;
+}
+
+.tela-login {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 25px;
+  position: relative;
+  overflow: hidden;
+}
+
+.tela-login::before {
+  content: "365 CHEAT  365";
+  position: absolute;
+  top: 8%;
+  left: -8%;
+  font-size: 90px;
+  font-weight: 900;
+  letter-spacing: 10px;
+  color: rgba(255,0,0,0.05);
+  transform: rotate(-14deg);
+  white-space: nowrap;
+}
+
+.tela-login::after {
+  content: "365";
+  position: absolute;
+  bottom: 7%;
+  right: -4%;
+  font-size: 130px;
+  font-weight: 900;
+  letter-spacing: 12px;
+  color: rgba(255,0,0,0.05);
+  transform: rotate(-10deg);
+}
+
+.carta-fundo {
+  position: absolute;
+  width: 135px;
+  height: 190px;
+  border-radius: 18px;
+  background: linear-gradient(
+    160deg,
+    rgba(255,0,0,0.16),
+    rgba(255,255,255,0.02)
+  );
+  border: 1px solid rgba(255,0,0,0.25);
+  box-shadow: 0 30px 80px rgba(255,0,0,0.12);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 58px;
+  color: rgba(255,0,0,0.35);
+  backdrop-filter: blur(4px);
+  animation: flutuar 6s infinite ease-in-out;
+}
+
+.carta-fundo span {
+  position: absolute;
+  top: 14px;
+  left: 16px;
+  font-size: 24px;
+  color: rgba(255,255,255,0.22);
+}
+
+.carta1 {
+  top: 8%;
+  left: 8%;
+  transform: rotate(-18deg);
+}
+
+.carta2 {
+  top: 12%;
+  right: 9%;
+  transform: rotate(16deg);
+  animation-delay: 1s;
+}
+
+.carta3 {
+  bottom: 9%;
+  left: 11%;
+  transform: rotate(14deg);
+  animation-delay: 2s;
+}
+
+.carta4 {
+  bottom: 8%;
+  right: 12%;
+  transform: rotate(-15deg);
+  animation-delay: 3s;
+}
+
+@keyframes flutuar {
+  0%, 100% {
+    margin-top: 0;
+  }
+
+  50% {
+    margin-top: -18px;
+  }
+}
+
+.login-box {
+  width: 100%;
+  max-width: 430px;
+  background:
+    radial-gradient(circle at top right, rgba(255,0,0,0.15), transparent 36%),
+    rgba(10,10,10,0.96);
+  border: 1px solid var(--borda);
+  border-radius: 30px;
+  padding: 38px;
+  box-shadow: 0 35px 110px rgba(255,0,0,0.15);
+  position: relative;
+  overflow: hidden;
+  z-index: 10;
+  backdrop-filter: blur(18px);
+}
+
+.topo {
+  text-align: center;
+  margin-bottom: 26px;
+  position: relative;
+  z-index: 2;
+}
+
+.logo {
+  width: 76px;
+  height: 76px;
+  margin: 0 auto 20px;
+  border-radius: 22px;
+  background: linear-gradient(
+    135deg,
+    #660000,
+    #b30000,
+    #ff0000
+  );
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  box-shadow: 0 0 45px rgba(255,0,0,0.45);
+}
+
+.logo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 22px;
+}
+
+.topo h1 {
+  font-size: 35px;
+  margin-bottom: 8px;
+  letter-spacing: -1px;
+}
+
+.topo h1 span {
+  color: var(--roxo2);
+  text-shadow: 0 0 12px rgba(255,0,0,0.4);
+}
+
+.topo p {
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.abas {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-bottom: 24px;
+}
+
+.aba {
+  border: 1px solid var(--borda);
+  background: #09090d;
+  color: white;
+  border-radius: 15px;
+  padding: 13px;
+  font-weight: 900;
+  cursor: pointer;
+  transition: .3s;
+}
+
+.aba:hover {
+  border-color: rgba(255,0,0,0.4);
+}
+
+.aba.ativa {
+  background: linear-gradient(
+    135deg,
+    #660000,
+    #b30000,
+    #ff0000
+  );
+  border-color: transparent;
+  box-shadow: 0 0 25px rgba(255,0,0,0.35);
+}
+
+.campo {
+  margin-bottom: 19px;
+}
+
+label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 13px;
+  font-weight: bold;
+  color: #ffffff;
+}
+
+.input-area {
+  position: relative;
+}
+
+input {
+  width: 100%;
+  padding: 16px 50px 16px 16px;
+  border-radius: 16px;
+  border: 1px solid var(--borda2);
+  background: #07070a;
+  color: white;
+  outline: none;
+  font-size: 15px;
+  transition: .3s;
+}
+
+input:focus {
+  border-color: #ff0000;
+  box-shadow: 0 0 0 4px rgba(255,0,0,0.15);
+}
+
+.icone {
+  position: absolute;
+  top: 50%;
+  right: 16px;
+  transform: translateY(-50%);
+  color: var(--muted);
+  cursor: pointer;
+}
+
+.erro,
+.sucesso {
+  display: none;
+  border-radius: 15px;
+  padding: 13px;
+  margin-bottom: 18px;
+  color: white;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.erro {
+  background: rgba(255,50,50,0.10);
+  border: 1px solid rgba(255,80,80,0.35);
+}
+
+.sucesso {
+  background: rgba(0,255,120,0.10);
+  border: 1px solid rgba(0,255,120,0.35);
+}
+
+.btn-login,
+.btn-link {
+  width: 100%;
+  display: block;
+  text-align: center;
+  text-decoration: none;
+  border: none;
+  border-radius: 17px;
+  padding: 16px;
+  background: linear-gradient(
+    135deg,
+    #660000,
+    #b30000,
+    #ff0000
+  );
+  color: white;
+  font-size: 15px;
+  font-weight: 900;
+  cursor: pointer;
+  box-shadow: 0 0 28px rgba(255,0,0,0.35);
+  transition: .3s;
+}
+
+.btn-login:hover,
+.btn-link:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0 35px rgba(255,0,0,0.5);
+}
+
+.detalhe-baixo {
+  margin-top: 24px;
+  text-align: center;
+  color: #b8b8b8;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.detalhe-baixo strong {
+  color: #ffffff;
+}
+
+.escondido {
+  display: none;
+}
+
+@media (max-width: 600px) {
+  body {
+    overflow-y: auto;
+  }
+
+  .tela-login {
+    padding: 18px;
+  }
+
+  .login-box {
+    padding: 30px 24px;
+    border-radius: 26px;
+  }
+
+  .topo h1 {
+    font-size: 30px;
+  }
+
+  .carta-fundo {
+    width: 95px;
+    height: 135px;
+    font-size: 42px;
+    opacity: 0.65;
+  }
+}
