@@ -168,12 +168,10 @@ def login():
     conn.close()
 
     if conta is None:
-        flash("Usuário não encontrado.", "erro")
-        return redirect("/")
+    return "Usuário não encontrado"
 
-    if not check_password_hash(conta["senha_hash"], senha):
-        flash("Senha incorreta.", "erro")
-        return redirect("/")
+if not check_password_hash(conta["senha_hash"], senha):
+    return "Senha incorreta"
 
     session["usuario"] = conta["usuario"]
 
