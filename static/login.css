@@ -5,12 +5,12 @@
 }
 
 :root {
-  --roxo: #8b0000;
-  --roxo2: #ff0000;
+  --roxo: #7f00c7;
+  --roxo2: ##a600b7;
   --verde: #ffffff;
   --card: rgba(8,8,8,0.96);
-  --borda: rgba(255,0,0,0.18);
-  --borda2: rgba(255,0,0,0.28);
+  --borda: #40005e;
+  --borda2: #40005e;
   --muted: #b8b8b8;
 }
 
@@ -19,8 +19,8 @@ body {
   font-family: Arial, Helvetica, sans-serif;
   color: white;
   background:
-    radial-gradient(circle at top left, rgba(255,0,0,0.35), transparent 28%),
-    radial-gradient(circle at bottom right, rgba(255,0,0,0.25), transparent 30%),
+    radial-gradient(circle at top left, rgb(92,0,157), transparent 28%),
+    radial-gradient(circle at bottom right, rgb(92,0,157), transparent 30%),
     linear-gradient(135deg, #000000, #080808 45%, #120000);
   overflow-x: hidden;
 }
@@ -36,14 +36,14 @@ body {
 }
 
 .tela-login::before {
-  content: "365 CHEAT  365";
+  content: "Autoral System";
   position: absolute;
   top: 8%;
   left: -8%;
   font-size: 90px;
   font-weight: 900;
   letter-spacing: 10px;
-  color: rgba(255,0,0,0.05);
+  color: rgba(19,0,28,0.287);
   transform: rotate(-14deg);
   white-space: nowrap;
 }
@@ -56,7 +56,7 @@ body {
   font-size: 130px;
   font-weight: 900;
   letter-spacing: 12px;
-  color: rgba(255,0,0,0.05);
+  color: rgba(19,0,28,0.287);
   transform: rotate(-10deg);
 }
 
@@ -67,16 +67,16 @@ body {
   border-radius: 18px;
   background: linear-gradient(
     160deg,
-    rgba(255,0,0,0.16),
+    #2b0a33,
     rgba(255,255,255,0.02)
   );
-  border: 1px solid rgba(255,0,0,0.25);
-  box-shadow: 0 30px 80px rgba(255,0,0,0.12);
+  border: 1px solid #2b0a33;
+  box-shadow: 0 30px 80px #2b0a33;
   display: flex;
   align-items: center;
   justify-content: center;
   font-size: 58px;
-  color: rgba(255,0,0,0.35);
+  color: #6600c5;
   backdrop-filter: blur(4px);
   animation: flutuar 6s infinite ease-in-out;
 }
@@ -130,12 +130,12 @@ body {
   width: 100%;
   max-width: 430px;
   background:
-    radial-gradient(circle at top right, rgba(255,0,0,0.15), transparent 36%),
+    radial-gradient(circle at top right, #2b0a33, transparent 36%),
     rgba(10,10,10,0.96);
   border: 1px solid var(--borda);
   border-radius: 30px;
   padding: 38px;
-  box-shadow: 0 35px 110px rgba(255,0,0,0.15);
+  box-shadow: 0 35px 110px #2b0a33;
   position: relative;
   overflow: hidden;
   z-index: 10;
@@ -156,15 +156,15 @@ body {
   border-radius: 22px;
   background: linear-gradient(
     135deg,
-    #660000,
-    #b30000,
-    #ff0000
+    #6600c5,
+    #6600c5,
+    #9300ec
   );
   display: flex;
   align-items: center;
   justify-content: center;
   overflow: hidden;
-  box-shadow: 0 0 45px rgba(255,0,0,0.45);
+  box-shadow: 0 0 45px #6600c5;
 }
 
 .logo img {
@@ -182,7 +182,7 @@ body {
 
 .topo h1 span {
   color: var(--roxo2);
-  text-shadow: 0 0 12px rgba(255,0,0,0.4);
+  text-shadow: 0 0 12px #6600c5;
 }
 
 .topo p {
@@ -210,18 +210,18 @@ body {
 }
 
 .aba:hover {
-  border-color: rgba(255,0,0,0.4);
+  border-color: #2b0a33;
 }
 
 .aba.ativa {
   background: linear-gradient(
     135deg,
-    #660000,
-    #b30000,
-    #ff0000
+   #6600c5,
+   #6600c5,
+#9300ec
   );
   border-color: transparent;
-  box-shadow: 0 0 25px rgba(255,0,0,0.35);
+  box-shadow: 0 0 25px rgba(19,0,28,0.287);
 }
 
 .campo {
@@ -253,8 +253,8 @@ input {
 }
 
 input:focus {
-  border-color: #ff0000;
-  box-shadow: 0 0 0 4px rgba(255,0,0,0.15);
+  border-color: #9300ec;
+  box-shadow: 0 0 0 4px rgba(19,0,28,0.287);
 }
 
 .icone {
@@ -278,8 +278,8 @@ input:focus {
 }
 
 .erro {
-  background: rgba(255,50,50,0.10);
-  border: 1px solid rgba(255,80,80,0.35);
+  background: #2b0a33;
+  border: 1px solid #2b0a33;
 }
 
 .sucesso {
@@ -298,22 +298,22 @@ input:focus {
   padding: 16px;
   background: linear-gradient(
     135deg,
-    #660000,
-    #b30000,
-    #ff0000
+    #6600c5,
+    #6600c5,
+    #9300ec
   );
   color: white;
   font-size: 15px;
   font-weight: 900;
   cursor: pointer;
-  box-shadow: 0 0 28px rgba(255,0,0,0.35);
+  box-shadow: 0 0 28px #6600c5;
   transition: .3s;
 }
 
 .btn-login:hover,
 .btn-link:hover {
   transform: translateY(-2px);
-  box-shadow: 0 0 35px rgba(255,0,0,0.5);
+  box-shadow: 0 0 35px #2b0a33;
 }
 
 .detalhe-baixo {
